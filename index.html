@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website">
+  <title>Portfolio | Maulana Atha Saputro</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <!-- Icons: Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Kembali ke Home">PORT<span>FOLIO.</span></a>
+    <nav class="nav" id="navMenu" aria-label="Navigasi utama">
+      <!-- NAV: HOME / ABOUT / WORK / CERTIFICATE / CONTACT -->
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#certificates">Certificate</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema" title="Ganti tema">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HOME ==================== -->
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> HELLO, I'M</p>
+        <h1>Maulana Atha <span>Saputro.</span></h1>
+        <h2>Student · Web Developer · Creative · Atlit</h2>
+        <p class="intro">Saya senang membuat website yang menarik, responsif, dan mudah digunakan. Ini adalah tempat untuk mengenal saya dan melihat karya-karya saya.</p>
+        <div class="hero-buttons">
+          <a class="button primary" href="#work">Lihat Karya <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <!-- Ganti cv.pdf dengan file CV milikmu -->
+          <a class="button secondary" href="cv atha.pdf" download>Download CV <i class="fa-solid fa-download"></i></a>
+        </div>
+        <div class="socials" aria-label="Social media">
+          <!-- GANTI URL "#" dengan link profil sosial media kamu -->
+          <a href="https://www.instagram.com/taaaaa_291?fqnt=amlmNDQ2MmpvNXYx" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@arek.ganteng633?_r=1&_t=ZS-9Bt2zHaxkSD" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://github.com/sekolahakun337-commits/28_Maulana-atha-saputro-web-portofolio" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="www.linkedin.com/in/maulana-atha-saputro-7236a4453" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <!-- GANTI foto dengan foto sendiri. Klik foto di halaman untuk memilih gambar baru. -->
+          <img id="profilePhoto" src="atha.jpg" alt="Foto profil, klik untuk mengganti">
+          <label class="photo-edit" for="photoInput" title="Ganti foto"><i class="fa-solid fa-camera"></i></label>
+          <input type="file" id="photoInput" accept="image/*" hidden>
+        </div>
+        <span class="floating-tag tag-one"><i class="fa-solid fa-code"></i> Creative coding</span>
+        <span class="floating-tag tag-two"><i class="fa-solid fa-wand-magic-sparkles"></i> Keep learning</span>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section content-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-note"><span class="big-quote">“</span><p>Saya adalah seseorang yang suka belajar hal baru, mengembangkan ide, mengubahnya menjadi karya digital, dan pantang menyerah</p></div>
+        <div class="about-details">
+          <p>Perkenalkan, saya <strong>Maulana Atha Saputro</strong>. saya bersekolah di SMK KRIAN 1 SIDOARJO saya sedang menduduki bangku pelajar kelas 10.Saya sangat menyukai olahraga jadi saya mengikuti perlombaan pencak silat dan pernah bermain bahkan memenangkan beberapa kejuaraan.Meskipun saya menyukai olahraga saya masih menekuni jurusan yang saya pilih karena ini juga membantu untuk masa depan saya.Saya sedang belajar pengembangan web dan desain. Saya percaya proses belajar, konsistensi, dan rasa ingin tahu dapat membantu menghasilkan karya yang lebih baik.</p>
+          <div class="skill-list">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Sport</span><span>Problem Solving</span><span>Atlit</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WORK / PROJECTS ==================== -->
+    <section class="section content-section" id="work">
+      <div class="section-heading heading-row">
+        <div><p class="eyebrow">SELECTED PROJECTS</p><h2>My <span>Work</span></h2></div>
+        <p class="heading-description">Beberapa proyek dan latihan yang pernah saya kerjakan.</p>
+      </div>
+      <div class="project-grid">
+        <!-- Duplikat .project-card untuk menambah proyek -->
+        <article class="project-card">
+          <div class="project-art art-one"c><svg  xmlns="http://www.w3.org/2000/svg" width="128" height="128"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="M21.02 3.17c-.24-.04-5.8-.97-8.81 2.04-.67.67-1.14 1.47-1.47 2.3-.17-.24-.35-.47-.56-.69C7.7 4.34 3.15 5.1 2.95 5.13c-.42.07-.74.4-.81.81-.03.19-.79 4.75 1.69 7.23 1.52 1.52 3.82 1.82 5.41 1.82.28 0 .53 0 .76-.02v6.02h2v-6.05c.34.03.75.05 1.21.05 1.95 0 4.74-.37 6.58-2.21 3.01-3.01 2.08-8.58 2.04-8.81a.99.99 0 0 0-.81-.81ZM9.97 12.98c-1.17.08-3.47.05-4.73-1.21-1.27-1.27-1.29-3.56-1.21-4.74 1.17-.08 3.47-.05 4.73 1.21 1.27 1.27 1.29 3.56 1.21 4.74m8.41-1.59c-1.73 1.73-4.9 1.69-6.33 1.57-.12-1.43-.16-4.59 1.57-6.33 1.73-1.73 4.9-1.69 6.33-1.57.12 1.43.16 4.59-1.57 6.33"></path>
+</svg></i><span>01 / Menanam</span></div>
+          <div class="project-info"><div><h3>Kangkung</h3><p>Projek menanam kangkung merupakan kegiatan budidaya tanaman sayuran yang dilakukan untuk mempelajari cara menanam dan merawat kangkung dengan baik. Kegiatan ini meliputi persiapan media tanam, penanaman benih, penyiraman, serta pemantauan pertumbuhan hingga kangkung siap dipanen. Projek ini bertujuan untuk menambah pengetahuan tentang pertanian, melatih tanggung jawab, dan memanfaatkan lahan sederhana untuk menghasilkan sayuran yang sehat.</p></div><a href="kangkung.jpg" aria-label="Link proyek Portfolio" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          <div class="project-tags"><span>Ketahanan Pangan</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-two"><svg  xmlns="http://www.w3.org/2000/svg" width="128" height="128"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="M9.71 16.29 5.41 12l4.3-4.29-1.42-1.42L2.59 12l5.7 5.71zm6 1.42 5.7-5.71-5.7-5.71-1.42 1.42 4.3 4.29-4.3 4.29z"></path>
+</svg></i><span>02 / Coding</span></div>
+          <div class="project-info"><div><h3>Portofolio</h3><p>Projek ini merupakan kegiatan membuat website menggunakan HTML, CSS, dan JavaScript. HTML digunakan untuk menyusun struktur halaman, CSS untuk mengatur tampilan dan desain, sedangkan JavaScript digunakan untuk menambahkan fitur interaktif. Projek ini bertujuan untuk melatih kemampuan dasar pemrograman web serta menghasilkan website yang menarik, responsif, dan mudah digunakan.</p></div><a href="coding.jpg" aria-label="Link proyek Mini App" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATE ==================== -->
+    <section class="section content-section" id="certificates">
+      <div class="section-heading"><p class="eyebrow">ACHIEVEMENTS</p><h2>My <span>Certificates</span></h2></div>
+      <div class="certificate-list">
+        <!-- Ganti judul, penerbit, tanggal, dan href sesuai sertifikat. -->
+        <article class="certificate-item"><div class="certificate-icon"><i class="fa-solid fa-award"></i></div><div><h3>Sertifikat / HTML</h3><p>Sololearn · 2026</p></div><a href="sertif HTML.jpg" class="text-link">View <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+        <article class="certificate-item"><div class="certificate-icon"><i class="fa-solid fa-award"></i></div><div><h3>Sertifikat / CSS</h3><p>Sololearn · 2026</p></div><a href="sertif CSS.jpg" class="text-link">View <i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section content-section contact-section" id="contact">
+      <div class="contact-panel">
+        <div><p class="eyebrow">LET'S CONNECT</p><h2>Have a project<br>in <span>mind?</span></h2><p class="contact-copy">Punya ide, pertanyaan, atau ingin bekerja sama? Hubungi saya melalui email atau sosial media.</p></div>
+        <div class="contact-actions">
+          <!-- Ganti email dengan email aktif milikmu -->
+          <a class="button primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=@gmail.com&su=Pesan%20dari%20Website%20Portofolio&body=Halo,%20saya%20ingin%20menghubungi%20Anda.">Email Me <i class="fa-solid fa-paper-plane"></i></a>
+          <div class="contact-socials">
+            <a href="https://www.instagram.com/taaaaa_291?fqnt=amlmNDQ2MmpvNXYx" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@arek.ganteng633?_r=1&_t=ZS-9Bt2zHaxkSD" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://github.com/sekolahakun337-commits/28_Maulana-atha-saputro-web-portofolio" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="www.linkedin.com/in/maulana-atha-saputro-7236a4453" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home">PORT<span>FOLIO.</span></a><p>© <span id="year"></span> Maulana Atha Saputro. Made with care.</p><a href="#home" class="back-top" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></a></footer>
+</body>
+</html>
